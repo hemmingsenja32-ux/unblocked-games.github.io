@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVerse | Explorer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #833ab4;
+            --secondary: #fd1d1d;
+            --accent: #fcb045;
+            --bg: #0f0c29;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --text: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: var(--text);
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--secondary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 6rem 5%;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://unsplash.com');
+            background-size: cover;
+            background-position: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+
+        /* Game Grid */
+        .container { padding: 0 5% 5rem; }
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .game-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .game-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+
+        .card-img { width: 100%; height: 200px; object-fit: cover; }
+
+        .card-content { padding: 1.5rem; }
+
+        .card-tag {
+            font-size: 0.7rem;
+            background: var(--primary);
+            padding: 4px 8px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .rating { color: var(--accent); float: right; }
+
+        /* Search Bar */
+        .search-container {
+            max-width: 500px;
+            margin: -30px auto 40px;
+            position: relative;
+        }
+
+        .search-bar {
+            width: 100%;
+            padding: 15px 25px;
+            border-radius: 50px;
+            border: none;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">GAMEVERSE</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Library</a></li>
+            <li><a href="#">Trending</a></li>
+        </ul>
+        <i class="fas fa-user-circle fa-2x"></i>
+    </nav>
+
+    <header class="hero">
+        <h1>Level Up Your Reality</h1>
+        <p>Explore thousands of games and conquer new worlds.</p>
+    </header>
+
+    <div class="search-container">
+        <input type="text" class="search-bar" placeholder="Search for your next adventure...">
+    </div>
+
+    <main class="container">
+        <div class="game-grid">
+            <!-- Card 1 -->
+            <div class="game-card">
+                <img src="https://unsplash.com" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">RPG</span>
+                    <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+                    <h3>Cyber Echoes</h3>
+                </div>
+            </div>
+            <!-- Add more cards as needed -->
+        </div>
+    </main>
+
+</body>
+</html>
